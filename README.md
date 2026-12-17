@@ -234,6 +234,7 @@ Each round is a release; the script always uses the newest one.
 | `round-304` | 304 | LA1 | every analog library cell listed read-only: symbols shape by shape, labels, terminals, parameters |
 | `round-305` | 305 | LA2 | the analog library's remaining cells listed read-only |
 | `round-306` | 306 | LA3 | the purposes the analog library's symbols use, with their numbers and names, listed read-only |
+| `round-307` | AH1 | the property area's header numbers of three analog library cells, and of a scratch cell with a large parameter description |
 | `round-238` | The Tcl script's next part: the placed variants' text styles, properties and net details listed too, following round 237; the PCell round trip runs again. |
 | `round-237` | The Tcl script's next part: the placed variants' contents counted and listed, following what round 236's bindings answered; the PCell round trip runs again. |
 | `round-236` | The Tcl script's next part: the masters placed in a scratch design of writable copies and their variants listed, following what round 235's bindings answered; the PCell round trip runs again. |
