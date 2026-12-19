@@ -244,6 +244,7 @@ Each round is a release; the script always uses the newest one.
 | `round-314` | Lock files while a view is open, saved and closed; range bounds; bus and array records and a bus less a bit; creation times and change counters; the check before and after a first save; a library undefined after reassignment; round 313's netlists redone. |
 | `round-315` | A bus bit made by name then deleted; the library list's mode names; instances moved to another cell, saved and listed; the netlist probe with its lowest cell checked first. |
 | `round-316` | Instance-moving functions' argument forms; the netlist probe's lowest cell re-checked with its markers listed; working folders fixed. |
+| `round-317` | A four-bit bus alone for its counter; the instance-moving functions' arguments and moves; the netlist probe on a bound leaf. |
 | `round-238` | The Tcl script's next part: the placed variants' text styles, properties and net details listed too, following round 237; the PCell round trip runs again. |
 | `round-237` | The Tcl script's next part: the placed variants' contents counted and listed, following what round 236's bindings answered; the PCell round trip runs again. |
 | `round-236` | The Tcl script's next part: the masters placed in a scratch design of writable copies and their variants listed, following what round 235's bindings answered; the PCell round trip runs again. |
